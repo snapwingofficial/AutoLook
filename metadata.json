@@ -1,0 +1,7 @@
+{
+  "name": "AutoLook",
+  "description": "A professional automotive lookup tool for mechanics to find part numbers, battery sizes, and tire specifications using Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
